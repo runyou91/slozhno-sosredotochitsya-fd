@@ -6,7 +6,7 @@
   --title-decor-bg: #ff8dcb;
   --title-decor-color: #353430;
   --corner-color: #353430;
-  --page-bg-image: url(/images/cover-image-light.png);
+  --page-bg-image: url(../images/cover-image-light.png);
 }
 
 :root.theme-light .header__rec {
@@ -22,7 +22,7 @@
     --title-decor-bg: #ff8dcb;
     --title-decor-color: #353430;
     --corner-color: #353430;
-    --page-bg-image: url(/images/cover-image-light.png);
+    --page-bg-image: url(../images/cover-image-light.png);
   }
 
   :root:not(.theme-dark) .header__rec {
